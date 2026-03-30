@@ -50,3 +50,12 @@ Comparison with average performance,
  1 Sales_Dashboard.twbx → Tableau dashboard file.
  2 train.csv/xlxs → Dataset used.
  3 PNG images → Icons used.
+
+
+
+
+
+
+<img width="1440" height="900" alt="Screenshot 2026-03-30 at 7 44 10 PM" src="https://github.com/user-attachments/assets/478adb7e-c392-4755-8a25-711d0386f939" />
+
+
